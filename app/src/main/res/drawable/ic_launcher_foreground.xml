@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Excel varaq -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,24 h22 l12,12 v48 h-34 z" />
+    <!-- burchak buklamasi -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M48,24 l12,12 h-12 z" />
+    <!-- jadval qatorlari -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M32,48 h20 v4 h-20 z M32,58 h20 v4 h-20 z M32,68 h13 v4 h-13 z" />
+    <!-- kontaktga o'tish strelkasi -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,56 h10 v-7 l11,10 -11,10 v-7 h-10 z" />
+</vector>
